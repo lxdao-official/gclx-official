@@ -1,5 +1,5 @@
 import React from "react";
-import ReactDOM from "react-dom";
+import { createRoot } from "react-dom/client";
 
 import Dialog from "@mui/material/Dialog";
 import styled from "@emotion/styled";
@@ -72,18 +72,17 @@ function SimpleModal(props) {
 
 function showMessage(options) {
   const { title, body, type } = options;
-  const container = document.createDocumentFragment();
+  const root = createRoot(document.createDocumentFragment());
 
   function render({ visible }) {
-    ReactDOM.render(
+    root.render(
       <SimpleModal
         title={title}
         visible={visible}
         body={body}
         type={type}
         onClose={close}
-      />,
-      container
+      />
     );
   }
 

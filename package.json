@@ -4,30 +4,44 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "export": "next build && next export",
+    "export": "STATIC_EXPORT=1 next build",
     "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
     "@emotion/react": "^11.7.1",
     "@emotion/styled": "^11.6.0",
-    "@mui/icons-material": "^5.4.2",
-    "@mui/material": "^5.4.2",
-    "@mui/styles": "^5.6.2",
-    "@walletconnect/web3-provider": "^1.7.1",
-    "ethers": "^5.5.4",
+    "@mui/icons-material": "5.18.0",
+    "@mui/material": "5.18.0",
+    "@mui/styles": "5.18.0",
+    "@walletconnect/web3-provider": "1.8.0",
+    "ethers": "5.8.0",
     "file-saver": "^2.0.5",
-    "lodash": "^4.17.21",
+    "lodash": "4.18.1",
     "lxdao-ui": "^0.1.15",
-    "next": "12.0.10",
-    "react": "17.0.2",
-    "react-dom": "17.0.2",
-    "styled-components": "^6.1.18",
-    "web3modal": "^1.9.5"
+    "next": "15.5.29",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "styled-components": "5.3.11",
+    "web3modal": "^1.9.5",
+    "react-is": "18.3.1"
   },
   "devDependencies": {
     "babel-plugin-styled-components": "^2.0.2",
-    "eslint": "8.9.0",
-    "eslint-config-next": "12.0.10"
+    "eslint": "8.57.1",
+    "eslint-config-next": "15.5.29",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@types/styled-components": "^5.1.25",
+    "typescript": "5.9.3",
+    "@babel/core": "^7.28.0"
+  },
+  "resolutions": {
+    "@walletconnect/web3-provider/web3-provider-engine": "16.0.8"
+  },
+  "overrides": {
+    "@walletconnect/web3-provider": {
+      "web3-provider-engine@16.0.1": "16.0.8"
+    }
   }
 }

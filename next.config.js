@@ -1,4 +1,4 @@
 module.exports = {
-  output: 'standalone',
+  output: process.env.STATIC_EXPORT === '1' ? 'export' : 'standalone',
   reactStrictMode: true,
 }
